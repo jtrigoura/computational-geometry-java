@@ -1,0 +1,7 @@
+# start: x y
+150 150
+# each line: turn (degrees) then distance (pixels)
+0 450
+90 300
+90 450
+90 300
